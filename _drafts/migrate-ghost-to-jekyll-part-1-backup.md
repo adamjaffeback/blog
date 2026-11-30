@@ -30,17 +30,17 @@ In the rest of the post, I'll share step-by-step instructions for how to find th
 
 # Ghost Admin Panel
 
-There are a few steps you'll need to take in your Ghost admin panel. This can be accessed by yourURL.com/ghost and logging in.
+There are a few steps you'll need to take in your Ghost admin panel. This can be accessed at yourURL.com/ghost and logging in.
 
 ## 1. Content Export
 
-Navigate to Settings => Labs => Export
+Navigate to Settings => Labs => Export.
 
 This will generate a Ghost JSON file with all of your posts.
 
 ## 2. Link Structure
 
-Navigate to Settings => General. Search around for Permalinks
+Navigate to Settings => General. Search around for Permalinks.
 
 Write down the exact pattern you use.
 
@@ -52,7 +52,9 @@ Write down those providers so you can assess whether you want to migrate them la
 
 # Media Assets
 
-This is really going to depend on where you hosted your Ghost blog. Mine was on Azure Kudu.
+If you added images to your posts, this part is going to be really important for preserving the look and feel of your writing.
+
+My Ghost blog was hosted on Azure, so all of my media assets were on Azure Kudu. If you're on Amazon or another service, you may have to search around the interwebs for other instructions for this part. My guess is that the folder structure will be the same though.
 
 1. Log in to Azure
 2. Find your app name for the blog
@@ -75,10 +77,10 @@ Write down
 - TXT records
 - MX records
 
-My domain was hosted on Azure, but I'll move to a new domain on Namecheap.
+I didn't have a custom domain. For this relaunch, I'll buy a domain on Namecheap and configure it later.
 
 # Conclusion
 
-Go back up to the backup checklist at the top. Confirm you have everything.
+Scroll up to the backup checklist at the top. Confirm you have everything.
 
 Now load that all into the cloud somewhere so you have a second copy.
