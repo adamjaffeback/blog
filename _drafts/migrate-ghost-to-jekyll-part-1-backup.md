@@ -4,7 +4,7 @@ class: 'post-template'
 subclass: 'post'
 title: "Part 1: The Backup | Migrate Your Ghost Blog to Jekyll"
 date: "2026-11-30 00:00:00 -0700"
-cover: "/assets/images/2026/10/ghost-banner.jpg"
+cover: "/assets/images/2026/11/backup.jpg"
 slug: "part-1-ghost-to-jekyll"
 description: "How to back up before migrating a Ghost Blog to Jekyll"
 meta_title: "Part 1: The Backup | Migrate Your Ghost Blog to Jekyll"
